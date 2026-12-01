@@ -348,7 +348,7 @@
     position: relative; overflow: hidden;
   }
   
-  .project-img-data { background: linear-gradient(to right, #665044, #9C978C, #DEC9A5, #9C978C, #665044); }   
+  .project-img-data { background: linear-gradient(to right, #A87544, #D2B48C, #F5E6C8, #D2B48C, #A87544); }   
   .project-img-jasper { background: linear-gradient(to right, #6296A1, #A9CED8, #FAF8F1, #A9CED8, #6296A1); }   
   .project-img-sql { background: linear-gradient(to right, #C65D21, #D4A017, #F5E6C8, #D4A017, #C65D21); }   
 
